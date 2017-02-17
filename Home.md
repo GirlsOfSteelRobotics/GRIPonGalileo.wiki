@@ -1,7 +1,5 @@
 # GRIP vision processing on an Intel Galileo
 
-Girls of Steel, FIRST FRC Team 3504 (<http://girlsofsteelrobotics.com/>)
-
 This repository contains documentation and source code for running GRIP vision processing pipelines on an Intel Galileo embedded computer. The primary audience is FIRST FRC teams interested in using the retro-reflective targets on the game field as a guide for autonomous robot operation.
 
 This Wiki is divided into several set up guides:
