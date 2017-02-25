@@ -42,7 +42,7 @@ The instructions from Intel get very complicated at this stage, but everything p
 
 ## Install the mjpg_streamer command
 
-The mjpg_streamer utility will turn your Galileo into an IP camera, capturing video from a USB webcam and publishing it as an MJPEG stream on the network. MJPEG is the same format as supported by the Axis cameras recommended by FIRST, so GRIP has good support for it. This utility will be very useful during initial configuration and troubleshooting.
+The mjpg_streamer utility will turn your Galileo into an IP camera, capturing video from a USB webcam and publishing it as an MJPEG stream on the network. MJPEG is the same format as supported by the Axis cameras recommended by FIRST, so GRIP works well with it. This utility will be very useful during initial configuration and troubleshooting.
 
 * Download the pre-compiled version from SourceForge
   * <https://sourceforge.net/projects/mjpg-streamer/files/?source=navbar>
@@ -69,6 +69,6 @@ The mjpg_streamer utility is very flexible. As a result, it requires a long comm
   * After viewing the stream, you can press Control-C stop it and return to the shell prompt
 * Back on your computer, access the stream with a browser (any will do)
   * `http://galileo.local:1811/stream.html`
-  * If you stop and restart mjpg_streamer, you'll probably need to reload the page your browser
+  * If you stop and restart mjpg_streamer, you'll need to reload the page in your browser
 * If you want just the MJPEG stream without the menu interface around it (needed for GRIP input), the URL is:
   * `http://galileo.local:1811/?action=stream`
