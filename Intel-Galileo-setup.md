@@ -4,13 +4,13 @@
 
 Intel provides directions for setting up a microSD card for the Galileo. Pages are available for Mac OS X, Windows, or Linux users. On the Mac, the documentation has a few unnecessary steps so a much shorter summary is provided below that you can use instead of the full directions. Choose one of the options below.
 
-### Full directions
+### Option A: Full directions
 Only complete this first step, "Make a bootable microSD card"
 * Mac: <https://software.intel.com/en-us/get-started-galileo-mac-step1>
 * Windows: <https://software.intel.com/en-us/get-started-galileo-windows-step1>
 * Linux: <https://software.intel.com/en-us/get-started-galileo-linux-step1>
 
-### Quick directions (Mac only)
+### Option B: Quick directions (Mac only)
 * Download the Latest Yocto Poky Image from: <https://software.intel.com/galileo-image/latest>
   * The steps below assume this file is called `iot-devkit-prof-dev-image-galileo-20160606.zip`
   * Adjust the name if the latest file has a newer date or different filename format
