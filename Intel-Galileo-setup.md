@@ -82,10 +82,12 @@ Network Tables is a system developed by WPI for communication between the RoboRI
   * Use the green "Clone or Download" button to download a ZIP file of the source code
   * Transfer it to the Galileo via SCP with `scp Downloads/ntcore-master.zip root@galileo.local:`
 * From the root session on the Galileo
-  * Unpack the files with `unzip ntcore-master.zip`
-  * `cd ntcore-master`
-  * `cmake -DWITHOUT_JAVA:BOOL=ON -DWITHOUT_TESTS:BOOL=ON .`
-  * `make`
+  * `unzip ntcore-master.zip` to unpack the ZIP archive
+  * `cd ntcore-master` to change to the newly created directory
+  * `cmake -DWITHOUT_JAVA:BOOL=ON -DWITHOUT_TESTS:BOOL=ON .` to create Makefiles
+  * `make` to compile the source code into a shared library
     * This takes around 30 minutes but you can see the progress as each file is compiled
-  * `make install`
+  * `make install` to install the shared library into /usr/local/lib and header files into /usr/local/include
+  * `echo '/usr/local/lib' >> /etc/ld.so.conf` to tell the OS about the additional place to look for libraries
+  * `ldconfig -v` to update the list of available shared libraries
 
