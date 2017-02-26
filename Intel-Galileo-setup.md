@@ -72,3 +72,20 @@ The mjpg_streamer utility is very flexible. As a result, it requires a long comm
   * If you stop and restart mjpg_streamer, you'll need to reload the page in your browser
 * If you want just the MJPEG stream without the menu interface around it (needed for GRIP input), the URL is:
   * `http://galileo.local:1811/?action=stream`
+
+## Compile and install the Network Tables library
+
+Network Tables is a system developed by WPI for communication between the RoboRIO and the FRC drivers station. It can also be used on secondary computers such as the Intel Galileo to provide data to the RoboRIO. The Network Tables library, named libntcore.so, needs to be compiled from source code on the Galileo. After running the GRIP vision pipeline, the Network Tables library will be used to send results to the RoboRIO.
+
+* On your computer
+  * Visit https://github.com/wpilibsuite/ntcore
+  * Use the green "Clone or Download" button to download a ZIP file of the source code
+  * Transfer it to the Galileo via SCP with `scp Downloads/ntcore-master.zip root@galileo.local:`
+* From the root session on the Galileo
+  * Unpack the files with `unzip ntcore-master.zip`
+  * `cd ntcore-master`
+  * `cmake -DWITHOUT_JAVA:BOOL=ON -DWITHOUT_TESTS:BOOL=ON .`
+  * `make`
+    * This takes around 30 minutes but you can see the progress as each file is compiled
+  * `make install`
+
