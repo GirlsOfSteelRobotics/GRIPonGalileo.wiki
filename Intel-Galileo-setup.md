@@ -34,7 +34,9 @@ Only complete this first step, "Make a bootable microSD card"
 
 The instructions from Intel get very complicated past the first step, but the good news is the rest can be skipped. In particular, there is no need to attach a FTDI serial cable in order to establish an initial connection. The boot image is configured to allow incoming [[SSH|https://en.wikipedia.org/wiki/Secure_Shell]] connections right out of the box, so we'll use that instead.
 
-* Plug an Ethernet cable into the Galileo and your computer
+* Plug an Ethernet cable into the Galileo
+* Plug the other end into either a router shared with your computer or directly to your computer
+  * If you attach the Galileo to a home router, it will have outgoing access to the Internet for setting the time, etc.
 * Log in as the `root` user using an SSH connection to `galileo.local`
   * On the Mac, enter this command in a Terminal window: `ssh root@galileo.local`
   * On Windows, install Putty or the equivalent to log in
