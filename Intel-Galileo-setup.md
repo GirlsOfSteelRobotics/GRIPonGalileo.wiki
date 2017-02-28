@@ -49,6 +49,9 @@ The instructions from Intel get very complicated past the first step, but the go
   * `ln -s ../usr/share/zoneinfo/America/New_York /etc/localtime`
   * `echo America/New_York > /etc/timezone`
   * (If you're not in the US-Eastern timezone, find your timezone with `ls /usr/share/zoneinfo*` and replace the `America/New_York` part of the commands)
+* If necessary, set the date and time
+  * `date 021816302017` sets the date to 18-Feb-2017 4:30 PM local time
+    * The format is somewhat unexpected: [MMDDhhmm[[CC]YY]; see `date --help` for details
 
 ## Install the mjpg_streamer command
 
