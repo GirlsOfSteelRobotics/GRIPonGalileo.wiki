@@ -5,8 +5,8 @@ This repository contains documentation and source code for running GRIP vision p
 This Wiki is divided into several set up guides:
 * [[Why use the Intel Galileo for vision processing?|Why-Intel-Galileo]]
 * [[Intel Galileo setup]]
+* [[Compiling and installing GRIPonGalileo]]
 * [[Creating the GRIP pipeline]]
-* [[Compiling and installing GRIP-Runner]]
 * [[Microsoft Lifecam manual exposure details|Microsoft-Lifecam-manual-exposure]]
 
 As an introduction, here are the three main components of the project:
