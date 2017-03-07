@@ -2,7 +2,7 @@
 
 This repository contains documentation and source code for running GRIP vision processing pipelines on an Intel Galileo embedded computer. The primary audience is FIRST FRC teams interested in using the retro-reflective targets on the game field as a guide for autonomous robot operation.
 
-This Wiki is divided into several set up guides:
+This Wiki is divided into several guides:
 * [[Why use the Intel Galileo for vision processing?|Why-Intel-Galileo]]
 * [[Intel Galileo setup]]
 * [[Compiling and installing GRIPonGalileo]]
