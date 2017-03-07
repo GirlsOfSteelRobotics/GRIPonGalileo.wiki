@@ -22,7 +22,7 @@ After completing the [[Intel Galileo Setup]], the next step is to download, comp
 
 ## Define a service for GRIPonGalileo
 
-* Continuing with the root session on the Galileo
-  * `cp -p GRIPonGalileo.service /lib/systemd/system/` to put the service definition in place
+* From a root session on the Galileo
+  * `cp -p ~/GRIPonGalileo/GRIPonGalileo.service /lib/systemd/system/` to put the service definition in place
   * `systemctl enable GRIPonGalileo` to enable running GRIPonGalileo automatically after booting
   * `systemctl start GRIPonGalileo` to begin running GRIPonGalileo right now
