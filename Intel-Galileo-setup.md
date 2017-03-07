@@ -1,5 +1,7 @@
 # Intel Galileo setup
 
+To prepare an Intel Galileo for use with this project, follow the steps below to prepare a microSD card to be the "hard disk" for the system. This is a one-time process that starts with a new Galileo and empty (or re-usable) microSD card and ends with an environment that is ready for the GRIPonGalileo software.
+
 ## Create a Galileo boot image
 
 Intel provides directions for setting up a microSD card for the Galileo. Pages are available for Mac OS X, Windows, or Linux users. On the Mac, the documentation has a few unnecessary steps so a much shorter summary is provided below that you can use instead of the full directions. Choose one of the options below.
@@ -108,3 +110,5 @@ Network Tables is a system developed by WPI for communication between the RoboRI
   * `echo '/usr/local/lib' >> /etc/ld.so.conf` to tell Linux about the additional place to look for libraries
   * `ldconfig -v` to update the list of available shared libraries
 
+
+**Next Step:** [[Compiling and installing GRIPonGalileo]]
